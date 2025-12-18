@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>RHS Chronic Absenteeism</title>
+  <meta name="theme-color" content="#0b3d91">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <h1 id="title">RHS Chronic Absenteeism</h1>
+    <div class="sub">Auto-updates from Google Sheets</div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="row">
+        <div class="kpi">
+          <div class="kpi-label">Latest</div>
+          <div class="kpi-value" id="latestVal">—</div>
+          <div class="kpi-meta" id="latestDate">—</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Average</div>
+          <div class="kpi-value" id="avgVal">—</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Range</div>
+          <div class="kpi-value" id="rangeVal">—</div>
+        </div>
+      </div>
+      <div class="chart-wrap">
+        <svg id="chart" viewBox="0 0 1000 520"></svg>
+        <div id="tooltip" class="tooltip" hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span id="status">Loading…</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

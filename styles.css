@@ -1,0 +1,18 @@
+:root{
+  --brand:#0b3d91;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --text:#12141a;
+  --muted:#5b6270;
+  --accent:#ffbf00;
+}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui;background:var(--bg);color:var(--text)}
+.header{padding:1rem;background:var(--brand);color:#fff}
+.container{max-width:960px;margin:0 auto;padding:1rem}
+.card{background:var(--card);border-radius:16px;padding:1rem}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.75rem;margin-bottom:1rem}
+.kpi-value{font-size:1.6rem;font-weight:800}
+svg{width:100%;height:auto}
+.tooltip{position:absolute;background:#111;color:#fff;padding:.3rem .5rem;border-radius:8px;font-size:.8rem}
+.footer{text-align:center;color:var(--muted);padding:1rem}
